@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "estate_app",
-    "slug": "estate_app",
+    "name": "Restate",
+    "slug": "restate",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "estateapp",
+    "scheme": "com.jsm.movieapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -32,7 +32,7 @@
         {
           "image": "./assets/images/splash-icon.png",
           "resizeMode": "cover",
-          "enableFullScreenImage_legacy":true,
+          "enableFullScreenImage_legacy": true,
           "backgroundColor": "#ffffff",
           "dark": {
             "backgroundColor": "#000000"
@@ -50,7 +50,8 @@
             "/assets/fonts/Rubik-SemiBold.ttf"
           ]
         }
-      ]
+      ],
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
